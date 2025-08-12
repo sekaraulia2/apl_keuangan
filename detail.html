@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rincian Murid</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+    <div class="app">
+        <div class="header">
+            <a class="back" href="list.html"><i class="fa-solid fa-arrow-left"></i></a>
+            Murid
+        </div>
+
+    <div class="detail-container">
+        <i class="fa-solid fa-circle-user detail-avatar-icon" id="avatar"></i>
+        <div class="detail-name" id="studentName">Felicia Anjani</div>
+        <div class="detail-meta" id="studentNis">Nis: 442525</div>
+        <div class="detail-meta" id="studentClass">Kelas : Jurumiyyah 1</div>
+
+        <div class="section-title">Tunggakan Biaya</div>
+        <div class="fee-list">
+            <div class="fee-row">
+                <div class="fee-left">
+                    <div class="fee-title">Syahriah</div>
+                    <div class="fee-sub">Batas Waktu: 2025-12-31</div>
+                </div>
+                <div class="fee-amount">Rp. 80.000</div>
+            </div>
+            <div class="fee-row">
+                <div class="fee-left">
+                    <div class="fee-title">Kitab</div>
+                    <div class="fee-sub">Batas Waktu: 2025-12-31</div>
+                </div>
+                <div class="fee-amount">Rp. 120.000</div>
+            </div>
+            <div class="fee-row">
+                <div class="fee-left">
+                    <div class="fee-title">Seragam</div>
+                    <div class="fee-sub">Batas Waktu: 2025-12-31</div>
+                </div>
+                <div class="fee-amount">Rp. 150.000</div>
+            </div>
+        </div>
+
+        <button class="pay-btn">Bayar</button>
+    </div>
+
+    <div class="bottom-nav">
+        <a href="list.html"><i class="fa-solid fa-house"></i><br>Beranda</a>
+        <a href="list.html" class="active"><i class="fa-solid fa-credit-card"></i><br>Pembayaran</a>
+        <a href="list.html"><i class="fa-solid fa-clock-rotate-left"></i><br>Riwayat</a>
+        <a href="#" id="profileNav"><i class="fa-solid fa-user"></i><br>Profil</a>
+    </div>
+    </div>
+
+    <script>
+      // Read query params and fill in detail
+      const params = new URLSearchParams(location.search);
+      const name = params.get('name');
+      const nis = params.get('nis');
+      const clazz = params.get('class');
+      if (name) document.getElementById('studentName').textContent = name;
+      if (nis) document.getElementById('studentNis').textContent = `Nis: ${nis}`;
+      if (clazz) document.getElementById('studentClass').textContent = `Kelas : ${clazz}`;
+      // Keep profile nav on same student (link to self with params)
+      const keep = new URL(location.href);
+      document.getElementById('profileNav').setAttribute('href', keep.pathname + '?' + params.toString());
+    </script>
+</body>
+<!-- This page is static to match the screenshot. In a real app, data would be dynamic. -->
+</html>
+

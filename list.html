@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Murid</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for icons (header back, avatars, bottom nav) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        /* Fine-tuning to match the screenshot precisely */
+        body { background-color: #f0f2f5; }
+        .app { max-width: 375px; margin: 0 auto; background: #ffffff; min-height: 100vh; }
+        .header { height: 96px; font-size: 18px; border-bottom-left-radius: 12px; border-bottom-right-radius: 12px; }
+        .header .back { font-size: 22px; }
+        .list { padding-top: 6px; }
+        .list li { padding: 16px 20px 14px; }
+        .avatar-icon { font-size: 48px; color: #d6d6d6; margin-right: 16px; }
+        .student-name { font-size: 18px; font-weight: 600; color: #111; line-height: 1.15; }
+        .student-class { font-size: 14px; color: #6e8ab6; margin-top: 4px; }
+        .bottom-nav { height: 72px; }
+        .bottom-nav i { font-size: 22px; }
+        .bottom-nav a { font-size: 12px; }
+        .bottom-nav .active { color: #111; font-weight: 600; }
+    </style>
+    
+    <!-- Make the whole viewport look like a mobile screen background -->
+</head>
+<body>
+    <div class="app">
+        <div class="header">
+            <div class="back"><i class="fa-solid fa-arrow-left"></i></div>
+            Murid
+        </div>
+
+        <ul class="list">
+        <li>
+            <a class="list-link" href="detail.html?name=Felicia%20Anjani&class=Jurumiyyah%201&nis=442525">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Felicia Anjani</span>
+                    <span class="student-class">Jurumiyyah 1</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Kinanti%20Maheswari&class=Jurumiyyah%202&nis=442526">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Kinanti Maheswari</span>
+                    <span class="student-class">Jurumiyyah 2</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Ferdy%20Wijaya&class=Jurumiyyah%202&nis=442527">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Ferdy Wijaya</span>
+                    <span class="student-class">Jurumiyyah 2</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Galang%20Ravindra&class=Jurumiyyah%201&nis=442528">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Galang Ravindra</span>
+                    <span class="student-class">Jurumiyyah 1</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Nebula%20Renjana&class=Jurumiyyah%201&nis=442529">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Nebula Renjana</span>
+                    <span class="student-class">Jurumiyyah 1</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Arkana%20Lintang&class=Jurumiyyah%201&nis=442530">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Arkana Lintang</span>
+                    <span class="student-class">Jurumiyyah 1</span>
+                </div>
+            </a>
+        </li>
+        <li>
+            <a class="list-link" href="detail.html?name=Keithara%20Pramoedya&class=Jurumiyyah%201&nis=442531">
+                <i class="fa-solid fa-circle-user avatar-icon"></i>
+                <div class="student-info">
+                    <span class="student-name">Keithara Pramoedya</span>
+                    <span class="student-class">Jurumiyyah 1</span>
+                </div>
+            </a>
+        </li>
+        </ul>
+
+        <div class="bottom-nav">
+            <a href="list.html"><i class="fa-solid fa-house"></i><br>Beranda</a>
+            <a href="list.html" class="active"><i class="fa-solid fa-credit-card"></i><br>Pembayaran</a>
+            <a href="list.html"><i class="fa-solid fa-clock-rotate-left"></i><br>Riwayat</a>
+            <a href="detail.html?name=Felicia%20Anjani&class=Jurumiyyah%201&nis=442525"><i class="fa-solid fa-user"></i><br>Profil</a>
+        </div>
+    </div>
+</body>
+</html>
+
+
